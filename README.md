@@ -93,7 +93,7 @@ dotnet build -c Release -p:GamePath="D:\Games\Probably Stolen"
 
 ## 开发者
 
-后续维护请先看 [`docs/05-QuickSave开发备忘录与工作流.md`](docs/05-QuickSave开发备忘录与工作流.md)——记录了十余个版本的返工原因与固化的六阶段工作流；[`docs/06-QuickSave开发提示词模板.md`](docs/06-QuickSave开发提示词模板.md) 可复制到新会话直接开场使用。
+源码结构清晰，`src/QuickSaveController.cs` 内有逐段中文注释，关键流程（原生存档调用、顾客队列重建、柜台货解码）都标注了对应的游戏原生方法。修改后按「构建」一节编译即可。
 
 遇到 bug 请按 Issue 模板提供：版本号、复现步骤、操作前后截图、日志。**日志和截图必须成对**，否则无法区分是数据层还是表现层问题。
 
