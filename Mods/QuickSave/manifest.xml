@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>local.quick-save</ID>
+  <Name>QuickSave · smilewindyy（手机端快速存读档）</Name>
+  <Author>smilewindyy</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>
+手机端触屏快速存读档：左上角半透明工具栏，S 保存当前进度到 QuickSave 自己的槽位，L 打开存档窗口选择载入/导出/删除。10 个槽位，存档在 Mods/QuickSave 目录，不占用游戏存档槽。载入后当前顾客、当日剩余队列、以及柜台上的货品全部恢复且不重复。
+作者 / Author: smilewindyy。
+Mobile touch quick save/load: translucent top-left toolbar. S saves to a QuickSave-owned slot; L opens a slot picker to load, export or delete. Ten slots under Mods/QuickSave, game save slots untouched. Current customer, remaining queue and counter goods are restored exactly, without duplication.
+Made by smilewindyy.
+  </Description>
+  <GameVersions>
+    <Version>0.46</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>QuickSave.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>files</Capability>
+    <Capability>reflection-external</Capability>
+  </Capabilities>
+</Manifest>
