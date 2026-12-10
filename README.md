@@ -7,7 +7,7 @@
 
 ## 版本
 - Mod 版本：（在 Mods 列表查看，如 1.0.0）
-- 游戏版本：（如 0.46）
+- 游戏版本：（ Android移植版 VERSION 100-REV6 0.46D）
 - 设备 / 系统：（如 Redmi K50 Pro / Android 13）
 
 ## 功能
