@@ -1,6 +1,9 @@
 # QuickSave
 
 > Android 版《Probably Stolen》手机端快速存读档模组 · by **smilewindyy**
+Mod 版本：（在 Mods 列表查看，如 1.0.0）
+游戏版本：（如 0.46）
+设备 / 系统：（如 Redmi K50 Pro / Android 13）
 
 左上角半透明 `S` / `L` 触屏按钮，10 个独立存档槽，支持保存 / 载入 / 导出 / 删除。**不占用游戏自带的过夜存档槽**，载入后当前顾客、当日剩余队列、柜台货物全部精确恢复。
 
@@ -68,9 +71,6 @@ dotnet build -c Release -p:GamePath="D:\Games\Probably Stolen"
 ├── src/                  源码
 │   ├── Mod.cs            Mod 入口
 │   └── QuickSaveController.cs  控制器（存档/恢复/UI）
-├── docs/
-│   ├── 05-QuickSave开发备忘录与工作流.md
-│   └── 06-QuickSave开发提示词模板.md
 ├── QuickSave.csproj      项目文件（GamePath 可配置）
 └── LICENSE               MIT
 ```
