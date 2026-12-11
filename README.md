@@ -1,4 +1,4 @@
-# QuickSave（Probably QuickSave）
+# QuickSave
 
 > 《深空当铺》（Probably Stolen）Android 版手机端快速存读档模组。左上角提供半透明 `S` / `L` 触屏工具栏，10 个独立存档槽，支持保存、载入、导出与删除，不占用游戏自带的过夜存档槽。
 
